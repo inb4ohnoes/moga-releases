@@ -57,6 +57,15 @@
       },
       "versions": [
         {
+          "version": "2.0.0",
+          "date": "2026-11-29T23:44:59:z",
+          "localizedDescription": "# release/2.0.0-15\n\nChanges since release/2.0.0-14\n\n- 2.0 Build 15 (7975383, 2026-11-29)\n- Remove redundant Siri manga updates phrase (aa7ea25, 2026-11-29)\n- Adapt Home featured carousel to wide layouts (bcdc27c, 2026-11-29)\n- Improve loading feedback and reader error recovery (52de2d1, 2026-11-29)\n- Update SDWebImage to 5.21.7 (35046ee, 2026-11-28)\n- Prefetch reader pages and preserve layout during scrolling (12d2ffe, 2026-11-28)\n- Match next-chapter pull to horizontal reading direction (3116c2e, 2026-11-28)\n- Pin release CI to Xcode 27.2 (0fa1ba3, 2026-11-28)",
+          "downloadURL": "https://github.com/inb4ohnoes/moga-releases/releases/download/release/2.0.0-15/Moga.ipa",
+          "size": 9866780,
+          "buildVersion": "15",
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.2.5",
           "date": "2026-11-26T23:12:43:z",
           "localizedDescription": "# release/1.2.5-13\n\nChanges since release/1.2.5-12\n\n- Bump build number to 13 (f2f0a20, 2026-11-26)\n- Restore iPad bottom tabs and fix unfolded Duo search layout (378114d, 2026-11-26)",
@@ -172,15 +181,6 @@
           "size": 8841373,
           "minOSVersion": "26.0",
           "localizedDescription": "# release/1.2-4\n\nChanges since release/1.2-3\n\n- 1.2 Build 4 (1470626, 2026-04-13)\n- Fix login view SDK warnings (ee0aea6, 2026-04-13)\n- Improve logged-out and login UX (f46ec77, 2026-04-13)\n- Localize remaining static download and status UI strings (5a3eb4e, 2026-04-12)"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "15",
-          "date": "2026-04-04T15:20:41:z",
-          "downloadURL": "https://github.com/inb4ohnoes/moga-releases/releases/download/release/1.1-15/Moga.ipa",
-          "size": 8729920,
-          "minOSVersion": "26.0",
-          "localizedDescription": "# release/1.1-15\n\nChanges since release/1.1-13\n\n- 1.1 Build 15 (da2926a, 2026-04-04)\n- Fix About header relayout after presentation (d2d9d33, 2026-04-04)\n- Restore Profile cell highlight behavior (bb7a916, 2026-04-04)\n- Fix status view footer layout and cache components (473a6b7, 2026-04-04)\n- Move folder (3ce8c52, 2026-04-04)\n- Refactor distinct classes into separate files (a8e06ba, 2026-04-04)\n- Native status API display first pass (d2a144e, 2026-04-04)\n- Set default reader preferences for first launch (2df7a04, 2026-03-30)\n- 1.1 Build 14 (f7781e9, 2026-03-29)\n- Localize language names and fill missing UI translations (47ac65f, 2026-03-28)\n- Fix chapter read status not updating in chapters list after pull-to-advance (840ad0b, 2026-03-28)\n- Update footer sizing (049ec96, 2026-03-28)\n- Center cat footer image so it appears the same size in both scroll modes (b4d743c, 2026-03-29)\n- Show footer in horizontal paging mode; fix overscroll threshold (4b4da4e, 2026-03-29)\n- Apply content mode immediately when useAspectFitMode changes (7e5f00c, 2026-03-29)\n- Gate overscroll animation on canScrollAdvance in scrollViewDidScroll (587a11d, 2026-03-29)\n- Guard overscroll-advance state around scroll/reading direction switches (61fe3e3, 2026-03-29)\n- Hide Reading Direction in vertical mode; restore horizontal overscroll advance (38f811e, 2026-03-29)\n- Add horizontal paging mode and View Options menu to reader (0692086, 2026-03-28)\n- Reduce reader debug churn and clean up refresh timers (d3a8ce3, 2026-03-27)"
         },
         {
           "version": "1.1",
