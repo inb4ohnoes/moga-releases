@@ -58,6 +58,15 @@
       "versions": [
         {
           "version": "2.0.0",
+          "date": "2026-12-05T22:15:43:z",
+          "localizedDescription": "# release/2.0.0-17\n\nChanges since release/2.0.0-16\n\n- 2.0.0 Build 17 (c23edf7, 2026-12-05)\n- Improve MangaDex sign-in and fill outer-display covers (e65b9a0, 2026-12-05)",
+          "downloadURL": "https://github.com/inb4ohnoes/moga-releases/releases/download/release/2.0.0-17/Moga.ipa",
+          "size": 9889307,
+          "buildVersion": "17",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.0.0",
           "date": "2026-12-05T16:03:03:z",
           "localizedDescription": "# release/2.0.0-16\n\nChanges since release/2.0.0-15\n\n- Use MangaDex public OAuth and migrate personal-client sessions (3ee6a51, 2026-12-05)\n- Avoid live layer snapshots in manga cover transitions (ba800fd, 2026-12-01)\n- Fix TestFlight upload handling and recover release publication (b8cd811, 2026-11-29)",
           "downloadURL": "https://github.com/inb4ohnoes/moga-releases/releases/download/release/2.0.0-16/Moga.ipa",
