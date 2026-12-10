@@ -58,6 +58,15 @@
       "versions": [
         {
           "version": "2.0.0",
+          "date": "2026-12-10T03:11:40:z",
+          "localizedDescription": "# release/2.0.0-18\n\nChanges since release/2.0.0-17\n\n- 2.0.0 Build 18 (45ccfc7, 2026-12-10)\n- Separate scroll layout from reading direction (eea32ae, 2026-12-10)\n- Allow pixel rounding in the featured card gradient test (22b523a, 2026-12-10)\n- Animate short horizontal swipes back to the current page (276ebfd, 2026-12-10)\n- Fit wide reader pages to height and pan across scans (e285766, 2026-12-10)\n- Reveal the hidden reader dock with a bottom-center tap (8609ff6, 2026-12-10)\n- Add configurable reader layout defaults by comic origin (c622bcf, 2026-12-10)\n- Add a reader layout picker with per-manga preferences (b009f3e, 2026-12-10)",
+          "downloadURL": "https://github.com/inb4ohnoes/moga-releases/releases/download/release/2.0.0-18/Moga.ipa",
+          "size": 9917299,
+          "buildVersion": "18",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.0.0",
           "date": "2026-12-05T22:15:43:z",
           "localizedDescription": "# release/2.0.0-17\n\nChanges since release/2.0.0-16\n\n- 2.0.0 Build 17 (c23edf7, 2026-12-05)\n- Improve MangaDex sign-in and fill outer-display covers (e65b9a0, 2026-12-05)",
           "downloadURL": "https://github.com/inb4ohnoes/moga-releases/releases/download/release/2.0.0-17/Moga.ipa",
